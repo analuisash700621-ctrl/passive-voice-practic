@@ -1,0 +1,256 @@
+/* --- Variables de Color (Paleta Ejecutiva / Educativa) --- */
+:root {
+    --primary-color: #1B365D;   /* Azul Marino Profundo */
+    --secondary-color: #4A90E2; /* Azul Brillante de Acento */
+    --bg-color: #F4F6F9;        /* Gris Claro Texturizado */
+    --text-color: #333333;      /* Gris Oscuro para Lectura */
+    --white: #FFFFFF;
+    --success-color: #2ECC71;   /* Verde Éxito */
+    --error-color: #E74C3C;     /* Rojo Error */
+}
+
+/* --- Estilos Globales --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Header & Footer --- */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 4px solid var(--secondary-color);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* --- Sección Teórica --- */
+.theory-section {
+    margin: 30px 0;
+}
+
+.theory-section h2, .quiz-header h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.grid-theory {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .grid-theory { grid-template-columns: 1fr; }
+}
+
+.card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 5px solid var(--secondary-color);
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.formula {
+    background: #eef4fc;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.card ul {
+    list-style: none;
+    font-size: 0.9rem;
+}
+
+.card li {
+    margin-bottom: 5px;
+}
+
+/* --- Zona del Quiz / Simulador --- */
+.quiz-section {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-top: 30px;
+}
+
+#progress-bar-container {
+    background: #E0E0E0;
+    border-radius: 10px;
+    height: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+#progress-bar {
+    background: var(--secondary-color);
+    height: 100%;
+    width: 10%;
+    transition: width 0.3s ease;
+}
+
+#question-counter {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* --- Tarjeta de Ejercicio --- */
+.exercise-card {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    padding: 25px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.tags {
+    margin-bottom: 15px;
+}
+
+.tag {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-right: 5px;
+    text-transform: uppercase;
+}
+
+#tag-type {
+    background: #5C768D;
+}
+
+.instruction {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.active-sentence {
+    font-size: 1.3rem;
+    font-style: italic;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    padding-left: 10px;
+    border-left: 3px solid var(--secondary-color);
+}
+
+/* --- Inputs y Botones --- */
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+@media (max-width: 600px) {
+    .input-area { flex-direction: column; }
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-primary:hover { background-color: #122542; }
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    margin-top: 15px;
+}
+
+.btn-secondary:hover { background-color: #357ABD; }
+
+/* --- Feedback --- */
+.feedback {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.feedback.correct {
+    background-color: #E8F8F5;
+    color: var(--success-color);
+    border: 1px solid var(--success-color);
+}
+
+.feedback.incorrect {
+    background-color: #FDEDEC;
+    color: var(--error-color);
+    border: 1px solid var(--error-color);
+}
+
+.correct-answer-display {
+    margin-top: 5px;
+    font-size: 0.95rem;
+    color: #333;
+    font-weight: normal;
+}
+
+/* --- Clases de Utilidad --- */
+.hidden { display: none !important; }

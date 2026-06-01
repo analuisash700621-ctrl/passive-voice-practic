@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Room: Active to Passive Voice</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Encabezado Principal -->
+    <header>
+        <div class="container">
+            <h1>Passive Voice Master</h1>
+            <p>Práctica interactiva de voz pasiva (Presente y Pasado) para estudiantes de Bachillerato.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Sección de Fórmulas / Acordeón de Repaso -->
+        <section class="theory-section">
+            <h2>Quick Review (Repaso Rápido)</h2>
+            <div class="grid-theory">
+                <div class="card">
+                    <h3>Simple Present Passive</h3>
+                    <p class="formula">Subject + is / am / are + Past Participle (V3)</p>
+                    <ul>
+                        <li><strong>Affirmative:</strong> The meal is prepared by the chef.</li>
+                        <li><strong>Negative:</strong> The dogs are not fed by him.</li>
+                        <li><strong>Interrogative:</strong> Are the books organized by the librarian?</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Simple Past Passive</h3>
+                    <p class="formula">Subject + was / were + Past Participle (V3)</p>
+                    <ul>
+                        <li><strong>Affirmative:</strong> The building was designed by the architect.</li>
+                        <li><strong>Negative:</strong> The sauce was not burnt by the chef.</li>
+                        <li><strong>Interrogative:</strong> Was the match won by the team?</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección del Simulador de Ejercicios -->
+        <section class="quiz-section">
+            <div class="quiz-header">
+                <h2>Practice Arena</h2>
+                <div id="progress-bar-container">
+                    <div id="progress-bar"></div>
+                </div>
+                <p id="question-counter">Pregunta 1 de 10</p>
+            </div>
+
+            <div class="quiz-body">
+                <!-- Tarjeta del ejercicio actual -->
+                <div class="exercise-card">
+                    <div class="tags">
+                        <span id="tag-tense" class="tag">Tense</span>
+                        <span id="tag-type" class="tag">Type</span>
+                    </div>
+                    <p class="instruction">Transforma la siguiente oración a <strong>Voz Pasiva</strong>:</p>
+                    <p id="active-sentence" class="active-sentence">"The chef prepares the meal."</p>
+                    
+                    <div class="input-area">
+                        <input type="text" id="user-answer" placeholder="Escribe tu respuesta en inglés aquí..." autocomplete="off">
+                        <button id="btn-check" class="btn-primary">Verificar</button>
+                    </div>
+
+                    <!-- Mensajes de Retroalimentación -->
+                    <div id="feedback" class="feedback hidden">
+                        <p id="feedback-text"></p>
+                        <p id="correct-answer-display" class="hidden"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controles de navegación -->
+            <div class="quiz-footer">
+                <button id="btn-next" class="btn-secondary hidden">Siguiente Ejercicio</button>
+                <button id="btn-restart" class="btn-secondary hidden">Reiniciar Práctica</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Plataforma de Práctica de Inglés para Bachillerato.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
